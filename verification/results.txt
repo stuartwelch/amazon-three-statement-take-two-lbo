@@ -1,0 +1,80 @@
+Amazon three-statement model, Base ($mm)            Python          Workbook
+MATCH  Revenue, Year 1                                   827,545.3732      827,545.3732
+MATCH  Revenue, Year 2                                   951,677.1792      951,677.1792
+MATCH  Revenue, Year 3                                 1,099,187.1420    1,099,187.1420
+MATCH  Revenue, Year 4                                 1,247,577.4061    1,247,577.4061
+MATCH  Revenue, Year 5                                 1,391,048.8078    1,391,048.8078
+MATCH  EBITDA, Year 1                                    168,322.7289      168,322.7289
+MATCH  EBITDA, Year 2                                    232,209.2317      232,209.2317
+MATCH  EBITDA, Year 3                                    312,169.1483      312,169.1483
+MATCH  EBITDA, Year 4                                    384,253.8411      384,253.8411
+MATCH  EBITDA, Year 5                                    453,481.9113      453,481.9113
+MATCH  Net income, Year 1                                 86,238.5507       86,238.5507
+MATCH  Net income, Year 2                                105,292.6416      105,292.6416
+MATCH  Net income, Year 3                                132,802.9614      132,802.9614
+MATCH  Net income, Year 4                                160,767.6691      160,767.6691
+MATCH  Net income, Year 5                                190,508.9646      190,508.9646
+MATCH  Free cash flow (CFO − capex), Year 1              -76,968.9573      -76,968.9573
+MATCH  Free cash flow (CFO − capex), Year 2              -94,219.8190      -94,219.8190
+MATCH  Free cash flow (CFO − capex), Year 3              -65,459.5412      -65,459.5412
+MATCH  Free cash flow (CFO − capex), Year 4              -13,338.1535      -13,338.1535
+MATCH  Free cash flow (CFO − capex), Year 5               60,911.3072       60,911.3072
+MATCH  Cash, Year 1                                      169,393.0427      169,393.0427
+MATCH  Cash, Year 2                                       70,406.2237       70,406.2237
+MATCH  Cash, Year 3                                       20,179.6824       20,179.6824
+MATCH  Cash, Year 4                                        2,074.5289        2,074.5289
+MATCH  Cash, Year 5                                       50,000.0000       50,000.0000
+MATCH  Revolver, Year 1                                        0.0000            0.0000
+MATCH  Revolver, Year 2                                        0.0000            0.0000
+MATCH  Revolver, Year 3                                   20,000.0000       20,000.0000
+MATCH  Revolver, Year 4                                   20,000.0000       20,000.0000
+MATCH  Revolver, Year 5                                   11,781.1638       11,781.1638
+MATCH  Term debt, Year 1                                 213,068.0000      213,068.0000
+MATCH  Term debt, Year 2                                 208,301.0000      208,301.0000
+MATCH  Term debt, Year 3                                 203,534.0000      203,534.0000
+MATCH  Term debt, Year 4                                 198,767.0000      198,767.0000
+MATCH  Term debt, Year 5                                 194,000.0000      194,000.0000
+MATCH  Balance gap, Year 1                                     0.0000            0.0000
+MATCH  Balance gap, Year 2                                     0.0000            0.0000
+MATCH  Balance gap, Year 3                                    -0.0000            0.0000
+MATCH  Balance gap, Year 4                                     0.0000            0.0000
+MATCH  Balance gap, Year 5                                     0.0000            0.0000
+Base: 5-year FCF -189,075, lowest cash 2,075, years below minimum 2
+Upside: 5-year FCF -109,610, lowest cash 38,168, years below minimum 2
+Downside: 5-year FCF -315,639, lowest cash -68,345, years below minimum 3
+
+Take-Two LBO, Base                                  Python          Workbook
+MATCH  Sponsor equity ($mm)                               44,205.4168       44,205.4168
+MATCH  Exit equity ($mm)                                  40,591.8402       40,591.8402
+MATCH  MOIC                                                    0.9183            0.9183
+MATCH  IRR                                                    -0.0169           -0.0169
+MATCH  IRR, entry 44.7x, exit 14x                             -0.0254           -0.0254
+MATCH  IRR, entry 44.7x, exit 16x                              0.0058            0.0058
+MATCH  IRR, entry 44.7x, exit 18x                              0.0335            0.0335
+MATCH  IRR, entry 44.7x, exit 20x                              0.0585            0.0585
+MATCH  IRR, entry 44.7x, exit 22x                              0.0813            0.0813
+MATCH  IRR, entry 49.7x, exit 14x                             -0.0509           -0.0509
+MATCH  IRR, entry 49.7x, exit 16x                             -0.0206           -0.0206
+MATCH  IRR, entry 49.7x, exit 18x                              0.0064            0.0064
+MATCH  IRR, entry 49.7x, exit 20x                              0.0307            0.0307
+MATCH  IRR, entry 49.7x, exit 22x                              0.0530            0.0530
+MATCH  IRR, entry 54.7x, exit 14x                             -0.0729           -0.0729
+MATCH  IRR, entry 54.7x, exit 16x                             -0.0432           -0.0432
+MATCH  IRR, entry 54.7x, exit 18x                             -0.0169           -0.0169
+MATCH  IRR, entry 54.7x, exit 20x                              0.0069            0.0069
+MATCH  IRR, entry 54.7x, exit 22x                              0.0286            0.0286
+MATCH  IRR, entry 59.7x, exit 14x                             -0.0921           -0.0921
+MATCH  IRR, entry 59.7x, exit 16x                             -0.0631           -0.0631
+MATCH  IRR, entry 59.7x, exit 18x                             -0.0373           -0.0373
+MATCH  IRR, entry 59.7x, exit 20x                             -0.0140           -0.0140
+MATCH  IRR, entry 59.7x, exit 22x                              0.0073            0.0073
+MATCH  IRR, entry 64.7x, exit 14x                             -0.1092           -0.1092
+MATCH  IRR, entry 64.7x, exit 16x                             -0.0807           -0.0807
+MATCH  IRR, entry 64.7x, exit 18x                             -0.0554           -0.0554
+MATCH  IRR, entry 64.7x, exit 20x                             -0.0326           -0.0326
+MATCH  IRR, entry 64.7x, exit 22x                             -0.0117           -0.0117
+Base: MOIC 0.92x, IRR -1.7%; a 20% IRR needs entry at or below 26.2x, about $123 a share
+Upside: MOIC 1.36x, IRR 6.4%; a 20% IRR needs entry at or below 34.3x, about $163 a share
+Downside: MOIC 0.26x, IRR -23.7%; a 20% IRR needs entry at or below 14.2x, about $65 a share
+
+ALL MATCH
