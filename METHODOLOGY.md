@@ -20,4 +20,4 @@
 
 - **Color code:** blue on yellow is an input, black is a formula, green is a link to another tab.
 - **Sensitivity tables:** live formulas, not Data Tables.
-- **Checks:** PASS, FAIL for a broken model, and FLAG when Amazon's cash falls below its minimum.
+- **Checks:** PASS, FAIL for a broken model, and FLAG for a real cash or debt warning in the selected case. The dashboards show a flag as CASH GAP (Amazon) or DEBT RISK (Take-Two).
