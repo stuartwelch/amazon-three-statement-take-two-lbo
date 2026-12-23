@@ -14,7 +14,7 @@
 2. Debt is 9.0x senior and 2.0x subordinated on trailing EBITDA. Sponsor equity fills the rest.
 3. Free cash flow repays 1% of the term loan each year, and 75% of spare cash prepays more.
 4. The sale is in Year 5 at 18.0x EBITDA. IRR and MOIC come from equity in and equity out.
-5. The highest price for a target IRR is solved with debt held fixed. See `verification/replicate_models.py`.
+5. The highest price for the target IRR is a live formula on the **Returns** tab (rows 77 to 89). Debt is sized on EBITDA, so it does not change with the price.
 
 ## Workbook standard
 

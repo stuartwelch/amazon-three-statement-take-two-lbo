@@ -36,7 +36,7 @@ The Take-Two case is a screening exercise. No bid is known or implied.
 
 - **Price:** The offer is 54.7x trailing EBITDA, because the trailing year ends seven weeks before the GTA VI launch.
 - **Growth cannot carry it:** EBITDA grows 2.7 times, but selling at 18.0x cancels the gain. A $44.2bn equity check returns $40.6bn.
-- **Cases:** The highest price that earns 20% is about $163 a share in the Upside case and $65 in the Downside case.
+- **Cases:** The highest price that earns 20% is about $163 a share in the Upside case and $65 in the Downside case. The **Returns** tab calculates it live, so it updates with any input.
 
 ![Take-Two LBO dashboard](screenshots/TTWO_LBO_Dashboard.png)
 
