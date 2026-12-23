@@ -73,6 +73,8 @@ MATCH  IRR, entry 64.7x, exit 16x                             -0.0807           
 MATCH  IRR, entry 64.7x, exit 18x                             -0.0554           -0.0554
 MATCH  IRR, entry 64.7x, exit 20x                             -0.0326           -0.0326
 MATCH  IRR, entry 64.7x, exit 22x                             -0.0117           -0.0117
+MATCH  Highest entry multiple for a 20% IRR                   26.1856           26.1856
+MATCH  Highest price per share for a 20% IRR                 123.3078          123.3078
 Base: MOIC 0.92x, IRR -1.7%; a 20% IRR needs entry at or below 26.2x, about $123 a share
 Upside: MOIC 1.36x, IRR 6.4%; a 20% IRR needs entry at or below 34.3x, about $163 a share
 Downside: MOIC 0.26x, IRR -23.7%; a 20% IRR needs entry at or below 14.2x, about $65 a share

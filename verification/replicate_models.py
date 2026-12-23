@@ -130,7 +130,10 @@ def main():
             check(f"IRR, entry {en:.1f}x, exit {ex:.0f}x", lbo(ws, entry=en, exit_multiple=ex)[3], ret.cell(r, c).value)
     for case, name in enumerate(("Base", "Upside", "Downside")):
         m = max_entry(ws, case, 0.20)
-        price = (m * ws["C15"].value - 855.8) / 196.5  # net debt $mm and diluted shares mm, Sources tab
+        price = (m * ws["C15"].value - ws["C54"].value) / ws["C53"].value
+        if case == 0:
+            check("Highest entry multiple for a 20% IRR", m, ret["C84"].value)
+            check("Highest price per share for a 20% IRR", price, ret["C87"].value)
         _, _, moic, irr = lbo(ws, case)
         print(f"{name}: MOIC {moic:.2f}x, IRR {irr:.1%}; a 20% IRR needs entry at or below {m:.1f}x, about ${price:.0f} a share")
     print("\nALL MATCH" if ok else "\nDIFFERENCES FOUND")
